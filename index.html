@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HEAT-SMART BUSINESS | Beat the Heat. Protect Your People. Keep Your Business Resilient.</title>
+  <meta name="description" content="An educational campaign for small business owners and microentrepreneurs in Metro Manila about extreme heat, urban heat islands, and affordable ways to adapt.">
+
+  <!-- Your stylesheet (we will create it in a later step). -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Your JavaScript (we will create it in a later step). "defer" waits until the page is loaded. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Skip link: lets keyboard users jump straight to the main content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===================== SITE HEADER AND NAVIGATION ===================== -->
+  <header class="site-header">
+    <a class="site-header__brand" href="#top">HEAT-SMART BUSINESS</a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="site-nav__list">
+        <li><a href="#understanding-heat">Extreme heat</a></li>
+        <li><a href="#urban-heat-island">Urban heat islands</a></li>
+        <li><a href="#effects">Effects on business</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#budget">Budget planner</a></li>
+        <li><a href="#opportunities">Opportunities</a></li>
+        <li><a href="#worker-safety">Worker safety</a></li>
+        <li><a href="#policies">Policies</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== 1. HERO / INTRODUCTION ===================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 id="hero-title">HEAT-SMART BUSINESS</h1>
+      <p class="hero__subtitle">Building Climate-Resilient Microenterprises in Urban Communities</p>
+      <p class="hero__tagline">Beat the Heat. Protect Your People. Keep Your Business Resilient.</p>
+
+      <p>Extreme heat affects more than the weather. It can affect the people who keep a business running, the comfort of customers, daily operations, and the ability of entrepreneurs to earn a living.</p>
+      <p>For small businesses, preparing for extreme heat is not simply a health precaution. It is part of protecting workers, maintaining operations, and building a more resilient enterprise.</p>
+
+      <p class="hero__actions">
+        <a class="button button--primary" href="#checklist">Check Your Business’s Heat Readiness</a>
+        <a class="button button--secondary" href="#effects">Learn How Heat Affects Your Business</a>
+      </p>
+    </section>
+
+    <!-- ===================== 2. UNDERSTANDING EXTREME HEAT ===================== -->
+    <section id="understanding-heat" aria-labelledby="understanding-heat-title">
+      <h2 id="understanding-heat-title">Understanding extreme heat</h2>
+
+      <h3>What is extreme heat?</h3>
+      <p>Extreme heat happens when temperatures become unusually high and may create risks for people’s health, safety, and daily activities. The danger can become greater when high temperatures combine with high humidity, direct sunlight, physical exertion, and prolonged exposure.</p>
+
+      <h3>What is the heat index?</h3>
+      <p>The heat index, sometimes called the “feels-like” temperature, estimates how hot conditions feel when air temperature and relative humidity are considered together. It is not the same as the actual air temperature.</p>
+
+      <h3>PAGASA heat-index categories</h3>
+      <table class="data-table">
+        <caption>Heat-index categories and general health concerns</caption>
+        <thead>
+          <tr>
+            <th scope="col">Heat index</th>
+            <th scope="col">Classification</th>
+            <th scope="col">General health concern</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>27–32°C</td>
+            <th scope="row">Caution</th>
+            <td>Fatigue is possible with prolonged exposure and activity. Continuing activity could lead to heat cramps.</td>
+          </tr>
+          <tr>
+            <td>33–41°C</td>
+            <th scope="row">Extreme Caution</th>
+            <td>Heat cramps and heat exhaustion are possible. Continuing activity in the heat could lead to heat stroke.</td>
+          </tr>
+          <tr>
+            <td>42–51°C</td>
+            <th scope="row">Danger</th>
+            <td>Heat cramps and heat exhaustion are likely; heat stroke is probable with continued exposure.</td>
+          </tr>
+          <tr>
+            <td>52°C and above</td>
+            <th scope="row">Extreme Danger</th>
+            <td>Heat stroke is imminent.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="source-note" id="heat-index-source">Source of categories, ranges, and general health concerns: Philippine Atmospheric, Geophysical and Astronomical Services Administration [PAGASA] (n.d.).</p>
+
+      <p class="callout callout--limitation" id="heat-index-caveat"><strong>Important: these categories are general guidance, not a prediction for any one person.</strong> They communicate general risk. They are not a guarantee that a person will or will not become ill. Whether someone develops a heat-related illness also depends on physical activity, exposure duration, humidity, sunlight, clothing, ventilation, access to water, and individual vulnerability. Actual workplace risk should be assessed using real workplace conditions (PAGASA, n.d.; Department of Labor and Employment [DOLE], 2026).</p>
+
+      <!-- INTERACTIVE FEATURE 1: Heat Index Information Cards -->
+      <!-- Each card is a button. script.js will show or hide the panel below it. -->
+      <h3 id="heat-cards-title">Explore the heat-index cards</h3>
+      <p>Select a category to see its range, general risk, and a short precaution message. The ranges and general risk descriptions are based on PAGASA’s classification (PAGASA, n.d.). The precaution messages are the campaign’s own plain-language reminders. Like the table above, the cards are general guidance only. They cannot tell you whether any one person will become ill.</p>
+
+      <ul class="heat-cards" aria-labelledby="heat-cards-title">
+        <li class="heat-card heat-card--caution">
+          <button type="button" class="heat-card__button" id="heat-button-caution" aria-expanded="false" aria-controls="heat-panel-caution">
+            <span class="heat-card__name">Caution</span>
+            <span class="heat-card__range">27–32°C</span>
+          </button>
+          <div class="heat-card__panel" id="heat-panel-caution" role="region" aria-labelledby="heat-button-caution" hidden>
+            <p><strong>Heat index:</strong> 27–32°C</p>
+            <p><strong>General risk:</strong> Fatigue is possible with prolonged exposure and activity. Continuing activity could lead to heat cramps.</p>
+            <p><strong>Precaution:</strong> Take breaks, drink water, and avoid unnecessary prolonged exposure.</p>
+          </div>
+        </li>
+
+        <li class="heat-card heat-card--extreme-caution">
+          <button type="button" class="heat-card__button" id="heat-button-extreme-caution" aria-expanded="false" aria-controls="heat-panel-extreme-caution">
+            <span class="heat-card__name">Extreme Caution</span>
+            <span class="heat-card__range">33–41°C</span>
+          </button>
+          <div class="heat-card__panel" id="heat-panel-extreme-caution" role="region" aria-labelledby="heat-button-extreme-caution" hidden>
+            <p><strong>Heat index:</strong> 33–41°C</p>
+            <p><strong>General risk:</strong> Heat cramps and heat exhaustion are possible. Continuing activity in the heat could lead to heat stroke.</p>
+            <p><strong>Precaution:</strong> Increase precautions, reduce strenuous activity, and provide cool or shaded rest opportunities.</p>
+          </div>
+        </li>
+
+        <li class="heat-card heat-card--danger">
+          <button type="button" class="heat-card__button" id="heat-button-danger" aria-expanded="false" aria-controls="heat-panel-danger">
+            <span class="heat-card__name">Danger</span>
+            <span class="heat-card__range">42–51°C</span>
+          </button>
+          <div class="heat-card__panel" id="heat-panel-danger" role="region" aria-labelledby="heat-button-danger" hidden>
+            <p><strong>Heat index:</strong> 42–51°C</p>
+            <p><strong>General risk:</strong> Heat cramps and heat exhaustion are likely; heat stroke is probable with continued exposure.</p>
+            <p><strong>Precaution:</strong> Strongly limit heat exposure, monitor workers, and prioritize cooling and rest.</p>
+          </div>
+        </li>
+
+        <li class="heat-card heat-card--extreme-danger">
+          <button type="button" class="heat-card__button" id="heat-button-extreme-danger" aria-expanded="false" aria-controls="heat-panel-extreme-danger">
+            <span class="heat-card__name">Extreme Danger</span>
+            <span class="heat-card__range">52°C and above</span>
+          </button>
+          <div class="heat-card__panel" id="heat-panel-extreme-danger" role="region" aria-labelledby="heat-button-extreme-danger" hidden>
+            <p><strong>Heat index:</strong> 52°C and above</p>
+            <p><strong>General risk:</strong> Heat stroke is imminent.</p>
+            <p><strong>Precaution:</strong> Avoid continued exposure and follow official safety and emergency guidance.</p>
+          </div>
+        </li>
+      </ul>
+
+      <p><strong>Official resource:</strong> For current heat-index readings and updates, visit the
+        <a href="https://bagong.pagasa.dost.gov.ph/weather/heat-index" target="_blank" rel="noopener noreferrer">PAGASA Heat Index page<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+    </section>
+
+    <!-- ===================== 3. THE URBAN HEAT ISLAND EFFECT ===================== -->
+    <section id="urban-heat-island" aria-labelledby="urban-heat-island-title">
+      <h2 id="urban-heat-island-title">The urban heat island effect</h2>
+
+      <h3>Why can cities feel hotter?</h3>
+      <p>The urban heat island effect occurs when built-up urban areas become warmer than surrounding less-developed areas. Materials such as concrete and asphalt absorb and retain heat. Limited vegetation and shade, dense buildings, and heat released by human activities can contribute to warmer urban conditions.</p>
+
+      <h3>What does this mean for Metro Manila?</h3>
+      <p>Oliveros, Vallar, and Galvez (2019) investigated urbanization and weather in Metro Manila using the Weather Research and Forecasting model. Their study detected an urban heat island effect in selected urban and rural areas. The reported temperature differences were approximately 0.4–2.4°C for minimum temperatures and 0.83–2.3°C for maximum temperatures (Oliveros et al., 2019).</p>
+      <p class="callout callout--limitation">These are findings from the study’s selected areas and model period. They should not be interpreted as a temperature difference that applies uniformly to every location or day in Metro Manila.</p>
+
+      <h3>Why should entrepreneurs care?</h3>
+      <p>A business operating in a highly built-up area may face additional heat exposure, especially when it has limited shade, poor ventilation, metal roofing, or outdoor work areas. Understanding the surrounding environment helps entrepreneurs identify practical ways to reduce exposure.</p>
+    </section>
+
+    <!-- ===================== 4. HOW HEAT AFFECTS A SMALL BUSINESS ===================== -->
+    <section id="effects" aria-labelledby="effects-title">
+      <h2 id="effects-title">How heat affects a small business</h2>
+      <p class="section-lead">Heat can become a business continuity issue.</p>
+
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Workers and productivity</h3>
+          <ul>
+            <li>Workers may experience fatigue, discomfort, and heat-related illness.</li>
+            <li>Outdoor and physically demanding tasks can become more difficult during hot conditions.</li>
+            <li>Businesses may need additional breaks, adjusted schedules, or changes to work arrangements.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Customers and sales</h3>
+          <ul>
+            <li>Customers may avoid uncomfortable or poorly ventilated spaces.</li>
+            <li>Outdoor waiting areas and stalls may become less comfortable.</li>
+            <li>Businesses may need to improve shade, airflow, and access to drinking water.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Operating expenses</h3>
+          <ul>
+            <li>Entrepreneurs may spend more on water, fans, cooling, protective equipment, and improvements to work areas.</li>
+            <li>Power interruptions or unreliable cooling can make operations more difficult.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Business continuity</h3>
+          <ul>
+            <li>Heat-related illness, equipment or cooling problems, and uncomfortable working conditions can disrupt normal operations.</li>
+            <li>Planning ahead can help businesses identify risks before they become serious problems.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3>Research evidence</h3>
+      <p>A study using firm-level and weather data from 23 advanced economies found that more high-temperature days and heat waves were associated with reduced labor productivity. The effects were more pronounced among smaller and less productive firms (Costa et al., 2024).</p>
+      <p class="callout callout--limitation"><strong>Important limitation:</strong> The OECD study did not directly measure Metro Manila microenterprises. Its findings provide broader evidence about the relationship between heat stress and firm productivity, not a measured estimate of sales or productivity losses for Philippine small businesses.</p>
+    </section>
+
+    <!-- ===================== 5. PRACTICAL HEAT-SMART BUSINESS SOLUTIONS ===================== -->
+    <section id="solutions" aria-labelledby="solutions-title">
+      <h2 id="solutions-title">Practical heat-smart business solutions</h2>
+      <p class="section-lead">Start with affordable, practical changes.</p>
+
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Improve shade</h3>
+          <ul>
+            <li>Use suitable canopies, umbrellas, or other safe shade structures.</li>
+            <li>Reduce direct sunlight in customer and work areas.</li>
+            <li>Consider shade for waiting areas and outdoor workstations.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Improve ventilation</h3>
+          <ul>
+            <li>Keep airflow pathways clear where possible.</li>
+            <li>Use fans where they can safely improve air movement.</li>
+            <li>Consider heat buildup under roofs and in enclosed work areas.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Protect workers</h3>
+          <ul>
+            <li>Make safe drinking water readily accessible.</li>
+            <li>Provide shaded or cooler rest opportunities.</li>
+            <li>Adjust strenuous tasks to cooler periods when feasible.</li>
+            <li>Encourage workers to report symptoms and unsafe conditions.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Plan daily operations</h3>
+          <ul>
+            <li>Monitor official heat advisories and forecasts.</li>
+            <li>Review work schedules during periods of extreme heat.</li>
+            <li>Identify tasks that can be postponed, relocated, or modified.</li>
+            <li>Prepare a simple response procedure for heat-related emergencies.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Think about long-term improvements</h3>
+          <ul>
+            <li>Explore energy-conscious cooling and ventilation.</li>
+            <li>Consider suitable vegetation or green shade solutions.</li>
+            <li>Review the layout and materials of the work area when making improvements.</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="callout"><strong>Reminder:</strong> Choose solutions based on the business’s actual environment, available resources, and worker needs. A fan or canopy alone does not guarantee a safe workplace. Workplace risks should be assessed based on actual conditions, not a heat-index category alone (DOLE, 2026).</p>
+    </section>
+
+    <!-- ===================== 6. INTERACTIVE HEAT-READINESS CHECKLIST ===================== -->
+    <!-- INTERACTIVE FEATURE 2: Heat-Readiness Checklist -->
+    <section id="checklist" aria-labelledby="checklist-title">
+      <h2 id="checklist-title">Heat-readiness checklist</h2>
+      <p class="section-lead">Is your business prepared for extreme heat?</p>
+      <p>Check each practice that is currently in place.</p>
+
+      <form id="checklist-form">
+        <fieldset>
+          <legend>Heat-prevention practices in my business</legend>
+
+          <ul class="checklist">
+            <li><input type="checkbox" id="check-1" name="readiness" value="1"><label for="check-1">Safe drinking water is readily accessible to workers.</label></li>
+            <li><input type="checkbox" id="check-2" name="readiness" value="1"><label for="check-2">A shaded or cooler rest area is available.</label></li>
+            <li><input type="checkbox" id="check-3" name="readiness" value="1"><label for="check-3">Work schedules can be adjusted during extreme heat.</label></li>
+            <li><input type="checkbox" id="check-4" name="readiness" value="1"><label for="check-4">Strenuous tasks are planned for cooler periods when possible.</label></li>
+            <li><input type="checkbox" id="check-5" name="readiness" value="1"><label for="check-5">The work area has adequate ventilation or airflow.</label></li>
+            <li><input type="checkbox" id="check-6" name="readiness" value="1"><label for="check-6">Workers know common warning signs of heat-related illness.</label></li>
+            <li><input type="checkbox" id="check-7" name="readiness" value="1"><label for="check-7">The business has a basic emergency response procedure.</label></li>
+            <li><input type="checkbox" id="check-8" name="readiness" value="1"><label for="check-8">Workers have a way to report heat discomfort or hazards.</label></li>
+            <li><input type="checkbox" id="check-9" name="readiness" value="1"><label for="check-9">The business monitors official heat advisories or forecasts.</label></li>
+            <li><input type="checkbox" id="check-10" name="readiness" value="1"><label for="check-10">Heat-prevention practices are reviewed and improved regularly.</label></li>
+          </ul>
+        </fieldset>
+
+        <!-- script.js will update this result area whenever a box is checked or unchecked -->
+        <div class="result" id="checklist-result" role="status" aria-live="polite">
+          <p class="result__score"><strong id="readiness-score">0</strong> of 10 practices checked</p>
+          <p class="result__label" id="readiness-label">Check the practices that are in place to see your result.</p>
+          <p class="result__message" id="readiness-message"></p>
+        </div>
+
+        <p><button type="reset" class="button button--secondary" id="checklist-reset">Clear checklist</button></p>
+      </form>
+
+      <h3>Suggested self-assessment</h3>
+      <table class="data-table">
+        <caption>How to read your readiness score</caption>
+        <thead>
+          <tr>
+            <th scope="col">Score</th>
+            <th scope="col">Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>0–3</td><td>Needs improvement</td></tr>
+          <tr><td>4–6</td><td>Developing readiness</td></tr>
+          <tr><td>7–8</td><td>Good preparation</td></tr>
+          <tr><td>9–10</td><td>Strong preparation</td></tr>
+        </tbody>
+      </table>
+
+      <p class="callout callout--limitation"><strong>Disclaimer:</strong> This checklist is an educational self-assessment created for the campaign. It is not an official DOLE inspection tool, legal compliance certificate, or guarantee of workplace safety. A high score does not remove the need to assess actual workplace hazards.</p>
+    </section>
+
+    <!-- ===================== 7. BUSINESS ADAPTATION BUDGET PLANNER ===================== -->
+    <!-- INTERACTIVE FEATURE 3: Business Adaptation Budget Calculator -->
+    <section id="budget" aria-labelledby="budget-title">
+      <h2 id="budget-title">Business adaptation budget planner</h2>
+      <p class="section-lead">How much might heat preparation cost your business?</p>
+      <p>Every business has different needs. Use this simple planner to estimate your own potential expenses. Enter your estimated amounts in Philippine pesos (₱). Leave a field empty if it does not apply.</p>
+
+      <form id="budget-form" novalidate>
+        <fieldset>
+          <legend>My estimated heat-preparation expenses</legend>
+
+          <div class="field">
+            <label for="budget-water">Drinking water and hydration supplies (₱)</label>
+            <input type="number" id="budget-water" name="water" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+
+          <div class="field">
+            <label for="budget-shade">Canopy, umbrella, or shade improvements (₱)</label>
+            <input type="number" id="budget-shade" name="shade" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+
+          <div class="field">
+            <label for="budget-ventilation">Fans or ventilation improvements (₱)</label>
+            <input type="number" id="budget-ventilation" name="ventilation" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+
+          <div class="field">
+            <label for="budget-clothing">Protective clothing and accessories (₱)</label>
+            <input type="number" id="budget-clothing" name="clothing" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+
+          <div class="field">
+            <label for="budget-rest">Rest-area improvements (₱)</label>
+            <input type="number" id="budget-rest" name="rest" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+
+          <div class="field">
+            <label for="budget-other">Other heat-prevention expenses (₱)</label>
+            <input type="number" id="budget-other" name="other" class="budget-input" min="0" step="any" inputmode="decimal" placeholder="0">
+          </div>
+        </fieldset>
+
+        <p class="form-actions">
+            <button type="reset" class="button button--secondary" id="budget-reset">Clear all</button>
+        </p>
+
+        <!-- script.js will fill in this result area -->
+        <div class="result" id="budget-result" role="status" aria-live="polite">
+          <p id="budget-message">Your estimated heat-preparation budget is ₱0.00. Enter your expenses to update the total.</p>
+        </div>
+      </form>
+
+      <p class="callout callout--limitation"><strong>Important:</strong> This planner uses only the amounts you enter. It does not show market prices, and the total is not a standard cost or a supplier quotation. It is intended for planning only.</p>
+    </section>
+
+    <!-- ===================== 8. ENTREPRENEURSHIP OPPORTUNITIES ===================== -->
+    <section id="opportunities" aria-labelledby="opportunities-title">
+      <h2 id="opportunities-title">Entrepreneurship opportunities</h2>
+
+      <h3>Can heat adaptation create business opportunities?</h3>
+      <p>Entrepreneurs can explore products and services that respond to heat-related needs in their communities. Potential ideas include:</p>
+      <ul>
+        <li>Affordable shade and canopy solutions for vendors and outdoor workers.</li>
+        <li>Drinking-water refill and hydration services.</li>
+        <li>Energy-conscious fans and ventilation products.</li>
+        <li>Breathable workwear, hats, and sun-protection accessories.</li>
+        <li>Planting, greening, and shade-improvement services for suitable business spaces.</li>
+      </ul>
+      <p class="callout callout--limitation">These are possible enterprise ideas, not guaranteed profitable ventures. Their viability depends on customer demand, costs, location, product quality, competition, and operating conditions.</p>
+
+      <h3>The entrepreneurial perspective</h3>
+      <p>Heat adaptation connects directly to four important areas of entrepreneurship:</p>
+      <ol>
+        <li><strong>Risk management:</strong> Entrepreneurs identify heat exposure and possible disruptions before they affect workers and operations.</li>
+        <li><strong>Resource management:</strong> Business owners decide how to allocate limited funds to water, shade, ventilation, and worker protection.</li>
+        <li><strong>Business continuity:</strong> Entrepreneurs prepare ways to maintain safer operations during periods of extreme heat.</li>
+        <li><strong>Opportunity recognition:</strong> Customer and community needs may create opportunities for useful products and services related to cooling, shade, hydration, and heat protection.</li>
+      </ol>
+      <p>A resilient entrepreneur does more than respond to a problem after it occurs. They identify risks, understand customer and worker needs, manage resources, and look for practical ways to adapt. Heat preparedness can therefore be considered part of responsible and sustainable business management.</p>
+      <p>A 2025 study by Becker, Leppert, and Köngeter examined climate-risk-management preferences among 625 microentrepreneurs in the Philippines. It considered information sharing and early warning, protective infrastructure, and climate-risk insurance (Becker et al., 2025).</p>
+      <p class="callout callout--limitation"><strong>Important limitation:</strong> The study concerns climate risks and environmental hazards broadly, not extreme heat alone. It nevertheless provides Philippine evidence that climate-risk management is relevant to microenterprise decision-making.</p>
+    </section>
+
+    <!-- ===================== 9. PROTECTING WORKERS DURING EXTREME HEAT ===================== -->
+    <section id="worker-safety" aria-labelledby="worker-safety-title">
+      <h2 id="worker-safety-title">Protecting workers during extreme heat</h2>
+      <p class="section-lead">People come before productivity.</p>
+
+      <p class="callout callout--emergency" id="heat-emergency-summary"><strong>Know the difference.</strong> Heat exhaustion needs prompt cooling and rest, because it can progress to heat stroke. Suspected heat stroke is a life-threatening medical emergency: call the National Emergency Hotline <strong>911</strong> immediately. Do not delay the call to prepare or start cooling.</p>
+
+      <h3 id="heat-illness-title">Heat exhaustion and suspected heat stroke</h3>
+
+      <div class="card-grid">
+        <article class="info-card info-card--exhaustion" aria-labelledby="heat-exhaustion-title">
+          <h4 id="heat-exhaustion-title">Heat exhaustion</h4>
+          <p><strong>Possible warning signs</strong> (Philippine Information Agency, 2026; National Library of Medicine, 2025):</p>
+          <ul>
+            <li>Weakness and extreme fatigue</li>
+            <li>Heat cramps</li>
+            <li>Nausea</li>
+            <li>Excessive sweating</li>
+            <li>Dizziness or lightheadedness</li>
+            <li>Headache</li>
+          </ul>
+          <p><strong>What to do</strong> (National Library of Medicine, 2025):</p>
+          <ul>
+            <li>Have the person lie down in a cool or shaded place.</li>
+            <li>Apply cool, wet cloths or cool water to the skin and use a fan.</li>
+            <li>If the person is awake, alert, and able to swallow, give small sips of cool water.</li>
+            <li>Stay with the person. If symptoms do not improve, get worse, or any sign of heat stroke appears, treat it as suspected heat stroke and call <strong>911</strong>.</li>
+          </ul>
+        </article>
+
+        <article class="info-card info-card--emergency" aria-labelledby="heat-stroke-title">
+          <h4 id="heat-stroke-title">Suspected heat stroke: this is an emergency</h4>
+          <p><strong>Possible warning signs</strong> (Philippine Information Agency, 2026; National Library of Medicine, 2025):</p>
+          <ul>
+            <li>Very high body temperature</li>
+            <li>Confusion or irrational behavior</li>
+            <li>Slurred speech</li>
+            <li>Convulsions (seizures)</li>
+            <li>Loss of consciousness</li>
+            <li>Difficulty breathing</li>
+          </ul>
+          <p><strong>What to do right away</strong> (Philippine Information Agency, 2026; National Library of Medicine, 2025):</p>
+          <ol>
+            <li><strong>Call the National Emergency Hotline 911 immediately</strong>, or take the person to the nearest health facility. <strong>Do not delay the call while you prepare or start cooling measures.</strong></li>
+            <li>Move the person to a cooler or shaded place and have them lie down, if it is safe to do so.</li>
+            <li>Begin cooling while waiting for emergency help, where possible: apply cool, wet cloths or cool water to the skin, use a fan, and place cold compresses on the neck, armpits, and groin.</li>
+            <li><strong>Do not give fluids or anything by mouth</strong> if the person is unconscious, vomiting, or cannot swallow safely.</li>
+          </ol>
+        </article>
+      </div>
+
+      <p class="callout callout--limitation"><strong>Important:</strong> This is general educational information. It is not a substitute for medical care, professional medical advice, or emergency response training. For severe symptoms or any sign of heat stroke, get emergency help first. The 911 advice comes from Department of Health guidance reported by the Philippine Information Agency. The cooling and first-aid steps, and some of the warning signs, come from MedlinePlus, a health encyclopedia of the United States National Library of Medicine.</p>
+
+      <h3>Workplace responsibility</h3>
+      <p>DOLE Labor Advisory No. 20, Series of 2026 provides guidelines for preventing and managing occupational heat stress during El Niño and other periods of extreme heat. It applies to private-sector employers and workers in workplaces where occupational heat stress or related hazards may occur (DOLE, 2026).</p>
+      <p>The advisory calls for employers to conduct and document a workplace-specific Hazard Identification, Risk Assessment, and Control process. Relevant factors include environmental heat, humidity, radiant and solar heat, work intensity, exposure duration, acclimatization, clothing and protective equipment, worker susceptibility, water availability, ventilation, cooling reliability, and power interruptions (DOLE, 2026).</p>
+      <p>Business owners are encouraged to consult the actual advisory and applicable occupational safety and health requirements. A heat-index category alone is not a substitute for a workplace risk assessment.</p>
+    </section>
+
+    <!-- ===================== 10. PHILIPPINE POLICIES AND USEFUL RESOURCES ===================== -->
+    <section id="policies" aria-labelledby="policies-title">
+      <h2 id="policies-title">Philippine policies and useful resources</h2>
+
+      <h3>Laws and guidance</h3>
+
+      <article class="policy">
+        <h4>Republic Act No. 11058 — Occupational Safety and Health Standards Law</h4>
+        <p>This law strengthens compliance with occupational safety and health standards. It establishes employer duties to provide safe and healthful working conditions and to inform workers about workplace hazards, preventive measures, and emergency procedures (Republic of the Philippines, 2018).</p>
+        <p><a href="https://lawphil.net/statutes/repacts/ra2018/ra_11058_2018.html" target="_blank" rel="noopener noreferrer">Read the official text of RA 11058<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </article>
+
+      <article class="policy">
+        <h4>DOLE Labor Advisory No. 20, Series of 2026</h4>
+        <p>Guidelines on the Prevention and Management of Heat Stress During El Niño and Other Periods of Extreme Heat. The advisory provides workplace guidance on heat-stress prevention, risk assessment, and management (DOLE, 2026).</p>
+        <p><a href="https://bwc.dole.gov.ph/wp-content/uploads/2026/10/Labor-Advisory-No.-20-26-Guidelines-on-the-Prevention-and-Management-of-Heat-Stress-During-El-Nino-and-Other-Periods-of-Extreme-Heat.pdf" target="_blank" rel="noopener noreferrer">Read the official advisory (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </article>
+
+      <article class="policy" id="policy-ra9729">
+        <h4>Republic Act No. 9729, as amended by Republic Act No. 10174 — Climate Change Act of 2009</h4>
+        <p>This law establishes the Philippine framework for mainstreaming climate change into government policy and planning. It declares a policy of encouraging the participation of national and local governments, businesses, nongovernment organizations, local communities, and the public in preventing and reducing the adverse impacts of climate change (Republic of the Philippines, 2009, 2012). Republic Act No. 10174 (2012) amended the Climate Change Act and established the People’s Survival Fund, a special fund in the National Treasury for financing adaptation programs and projects (Republic of the Philippines, 2012).</p>
+
+        <h5>The role of local government units</h5>
+        <p>The law gives local government units (LGUs) a frontline role in climate action. Its provisions on Local Climate Change Action Plans say the following (Republic of the Philippines, 2009, Sec. 14):</p>
+        <ul>
+          <li>LGUs are the frontline agencies for formulating, planning, and implementing climate change action plans in their own areas. These plans must be consistent with the Local Government Code, the national framework strategy, and the National Climate Change Action Plan.</li>
+          <li>Barangays are directly involved with municipal and city governments in prioritizing climate change issues and in identifying and carrying out practical solutions.</li>
+          <li>Municipal and city governments are to treat climate change adaptation as one of their regular functions. Provincial governments provide technical assistance, enforcement, and information management in support of municipal and city plans.</li>
+          <li>LGUs are to update their plans regularly to reflect changing social, economic, and environmental conditions and emerging issues.</li>
+          <li>The national government is responsible for extending technical and financial assistance to LGUs for their plans.</li>
+        </ul>
+        <p>The law also directs the Climate Change Commission to consult and coordinate with groups that include the private and corporate sectors when it develops the national and local action plans (Republic of the Philippines, 2009, 2012, Sec. 16).</p>
+
+        <h5>What this means for small businesses in urban communities</h5>
+        <p>The provisions described above assign responsibilities to government bodies. This campaign does not present them as legal obligations on individual microentrepreneurs.</p>
+        <p><strong>Campaign suggestion (not a legal requirement):</strong> Business owners who want to understand how their city or municipality is planning for climate change can ask their city or municipal hall or their barangay whether a local climate change action plan exists and how local businesses can take part.</p>
+        <p><a href="https://lawphil.net/statutes/repacts/ra2009/ra_9729_2009.html" target="_blank" rel="noopener noreferrer">Read the official text of RA 9729<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        <p><a href="https://lawphil.net/statutes/repacts/ra2012/ra_10174_2012.html" target="_blank" rel="noopener noreferrer">Read the official text of RA 10174<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </article>
+
+      <h3>Useful information sources</h3>
+      <ul>
+        <li><a href="https://bagong.pagasa.dost.gov.ph/weather/heat-index" target="_blank" rel="noopener noreferrer">PAGASA Heat Index<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.dole.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Labor and Employment<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://bwc.dole.gov.ph/" target="_blank" rel="noopener noreferrer">DOLE Bureau of Working Conditions<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li>National Emergency Hotline: <strong>911</strong></li>
+      </ul>
+    </section>
+
+    <!-- ===================== 11. CLOSING MESSAGE AND CALL TO ACTION ===================== -->
+    <section class="closing" id="closing" aria-labelledby="closing-title">
+      <h2 id="closing-title">A heat-smart business is a more prepared business</h2>
+      <p>Extreme heat is a shared challenge, but businesses can take practical steps to reduce risks. Protecting workers, improving the work environment, monitoring heat advisories, and planning expenses can help entrepreneurs prepare for hotter conditions.</p>
+      <p class="closing__message"><strong>Start small. Prepare early. Protect your people. Build a resilient business.</strong></p>
+      <p><a class="button button--primary" href="#checklist">Complete the Heat-Readiness Checklist and make a simple plan for your business</a></p>
+    </section>
+
+    <!-- ===================== REFERENCES (APA 7) ===================== -->
+    <section id="references" aria-labelledby="references-title">
+      <h2 id="references-title">References</h2>
+
+      <ul class="reference-list">
+        <li>Becker, A.-K., Leppert, G., &amp; Köngeter, A. (2025). Vulnerable entrepreneurs’ preferences for climate risk management: A discrete choice experiment with micro-enterprises in the Philippines. <em>Journal of Environmental Management, 392</em>, Article 126485. <a href="https://doi.org/10.1016/j.jenvman.2025.126485" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.jenvman.2025.126485<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Costa, H., Franco, G., Unsal, F., Mudigonda, S., &amp; Caldas, M. P. (2024). <em>The heat is on: Heat stress, productivity and adaptation among firms</em> (OECD Economics Department Working Papers No. 1828). OECD Publishing. <a href="https://doi.org/10.1787/19d94638-en" target="_blank" rel="noopener noreferrer">https://doi.org/10.1787/19d94638-en<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Department of Labor and Employment. (2026). <em>Labor Advisory No. 20, Series of 2026: Guidelines on the prevention and management of heat stress during El Niño and other periods of extreme heat</em>. <a href="https://bwc.dole.gov.ph/wp-content/uploads/2026/10/Labor-Advisory-No.-20-26-Guidelines-on-the-Prevention-and-Management-of-Heat-Stress-During-El-Nino-and-Other-Periods-of-Extreme-Heat.pdf" target="_blank" rel="noopener noreferrer">https://bwc.dole.gov.ph/wp-content/uploads/2026/10/Labor-Advisory-No.-20-26-Guidelines-on-the-Prevention-and-Management-of-Heat-Stress-During-El-Nino-and-Other-Periods-of-Extreme-Heat.pdf<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>National Library of Medicine. (2025, October 14). <em>Heat emergencies</em>. MedlinePlus. <a href="https://medlineplus.gov/ency/article/000056.htm" target="_blank" rel="noopener noreferrer">https://medlineplus.gov/ency/article/000056.htm<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Oliveros, J. M., Vallar, E. A., &amp; Galvez, M. D. (2019). Investigating the effect of urbanization on weather using the Weather Research and Forecasting (WRF) model: A case of Metro Manila, Philippines. <em>Environments, 6</em>(2), Article 10. <a href="https://doi.org/10.3390/environments6020010" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/environments6020010<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Philippine Atmospheric, Geophysical and Astronomical Services Administration. (n.d.). <em>Heat index</em>. <a href="https://bagong.pagasa.dost.gov.ph/weather/heat-index" target="_blank" rel="noopener noreferrer">https://bagong.pagasa.dost.gov.ph/weather/heat-index<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Philippine Information Agency. (2026, November 10). <em>DOH: Watch out for heat-related illnesses during El Niño</em>. <a href="https://pia.gov.ph/news/doh-watch-out-for-heat-related-illnesses-during-el-nino/" target="_blank" rel="noopener noreferrer">https://pia.gov.ph/news/doh-watch-out-for-heat-related-illnesses-during-el-nino/<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Republic of the Philippines. (2009). <em>Republic Act No. 9729: Climate Change Act of 2009</em>. <a href="https://lawphil.net/statutes/repacts/ra2009/ra_9729_2009.html" target="_blank" rel="noopener noreferrer">https://lawphil.net/statutes/repacts/ra2009/ra_9729_2009.html<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Republic of the Philippines. (2012). <em>Republic Act No. 10174: An Act establishing the People’s Survival Fund to provide long-term finance streams to enable the government to effectively address the problem of climate change, amending for the purpose Republic Act No. 9729, otherwise known as the “Climate Change Act of 2009,” and for other purposes</em>. <a href="https://lawphil.net/statutes/repacts/ra2012/ra_10174_2012.html" target="_blank" rel="noopener noreferrer">https://lawphil.net/statutes/repacts/ra2012/ra_10174_2012.html<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+
+        <li>Republic of the Philippines. (2018). <em>Republic Act No. 11058: An Act strengthening compliance with occupational safety and health standards and providing penalties for violations thereof</em>. <a href="https://lawphil.net/statutes/repacts/ra2018/ra_11058_2018.html" target="_blank" rel="noopener noreferrer">https://lawphil.net/statutes/repacts/ra2018/ra_11058_2018.html<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <p><strong>HEAT-SMART BUSINESS</strong> — Beat the Heat. Protect Your People. Keep Your Business Resilient.</p>
+    <p>An educational campaign for the Science, Technology, and Society (STS) Final Capstone Project, Bachelor of Science in Entrepreneurship. The information on this site is for education only. It is not medical advice, legal advice, or an official government assessment.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
